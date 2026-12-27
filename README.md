@@ -119,3 +119,7 @@ Dimina 的架构参考了[小程序标准化白皮书](https://www.w3.org/TR/min
 ## 开源协议
 
 Dimina 使用 [Apache License 2.0](./LICENSE) 开源。
+
+## 本地小程序 ZIP 导入
+
+除远程下发外，Android、iOS、Harmony 宿主也支持从本地 Dimina ZIP 导入小程序。ZIP 根目录需包含 `config.json` 和 `main/` 编译产物，详细格式与宿主 SDK 接口见 [宿主包管理说明](./docs/Host-Package-Management.md)。这样可以在不修改宿主壳内置小程序列表的情况下，导入独立编译的业务小程序。
