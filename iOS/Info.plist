@@ -30,6 +30,11 @@
 	<string>Dream Tapir uses contacts when a mini program requests contact authorization.</string>
 	<key>NSLocalNetworkUsageDescription</key>
 	<string>Dream Tapir uses the local network to discover and communicate with nearby services and devices.</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>Dream Tapir uses your location while a mini program is in use.</string>
 	<key>NSMicrophoneUsageDescription</key>
